@@ -1,4 +1,4 @@
-﻿Console.WriteLine("Por favor, ingrese tres números.");
+Console.WriteLine("Por favor, ingrese tres números.");
 
 Console.Write("Número 1: ");
 int num1 = Convert.ToInt32(Console.ReadLine());
